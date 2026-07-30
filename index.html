@@ -5,41 +5,55 @@
   <style>
     body {
       font-family: Arial, sans-serif;
-      background-color: #f5f5f5;
-      text-align: center;
+      background: linear-gradient(to right, #eef2f3, #dfe9f3);
       margin: 0;
-      padding: 0;
     }
 
     header {
-      background-color: #2c3e50;
+      background-color: #1e2a38;
       color: white;
-      padding: 30px 10px;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+      color: #ccc;
     }
 
     section {
-      margin: 30px;
-      padding: 20px;
+      max-width: 800px;
+      margin: 30px auto;
       background: white;
+      padding: 25px;
       border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     }
 
     h2 {
-      color: #2c3e50;
+      color: #1e2a38;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 5px;
     }
 
     ul {
-      list-style-type: none;
+      list-style: none;
       padding: 0;
     }
 
     li {
-      margin: 8px 0;
+      padding: 5px 0;
     }
 
-    a {
-      text-decoration: none;
-      color: #3498db;
+    .contact {
+      text-align: center;
+      font-weight: bold;
     }
   </style>
 </head>
@@ -54,8 +68,8 @@
   <section>
     <h2>About Me</h2>
     <p>
-      I am a Software Engineering graduate currently pursuing a Master’s in Computer Engineering. 
-      I am passionate about solving technical problems, supporting users, and building simple, effective solutions.
+      I am a Software Engineering graduate currently pursuing my Master’s in Computer Engineering. 
+      I enjoy solving technical problems, helping users understand systems better, and building simple solutions that work in real-life situations.
     </p>
   </section>
 
@@ -85,7 +99,7 @@
     </ul>
   </section>
 
-  <section>
+  <section class="contact">
     <h2>Contact</h2>
     <p>Email: hanselynf@gmail.com</p>
   </section>
